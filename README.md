@@ -1,3 +1,8 @@
+> **Retired on 2026-12-10: this repository gets no further updates.**
+> Use **[Code Chi Ting](https://github.com/codedaptive/ting)** instead: a Rust rewrite of CodeGraph built for coding
+> agents, checked answer for answer against it and about twice as fast on our test corpus (67.6 s against 127.4 s).
+> Install with `brew install codedaptive/codechi/ccting`, or see [code-chi.ai/ting](https://code-chi.ai/ting).
+
 <img src="docs/assets/codegraph-hub-hero.jpg" alt="CodeGraph-Hub: a centralized knowledge graph and repository analysis platform. Intelligence and analysis." width="100%">
 
 <div align="center">
